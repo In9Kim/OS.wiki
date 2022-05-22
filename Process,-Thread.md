@@ -23,16 +23,20 @@
  - 프로세스는 실행중 오류가 발생되면 다른 프로세스에 영향을 주지않음
  - 스레드는 실행중 오류가 발생하면 프로세스 내 모든 스레드 강제 종료
 
-### 5. Multi Program
+### 5. Context Switching
+ - cpu에서 여러 프로세스를 돌아가면서 작업 처리하는 것
+ - 동작중인 프로세스가 대기 하면서 해당 프로세스의 상태(Context)를 보관하고 대기하고 있다가 실행시 복구하는 비용
+
+### 6. Multi Program
 > ![멀티프로그램](https://user-images.githubusercontent.com/34940219/169700455-e511bbb8-3d6a-462a-a430-54a8b0159ac5.png)
 
  - 여러개의 프로그램을 메모리에 올려 놓고 동시에 실행 
  - 먼저 실행된 프로세스가 종료되기 전까지 다음 프로세스 실행 불가능
 
-### 6. Multi tasking
+### 7. Multi tasking
  - time slot을 아주 세밀하게 쪼개어, 프로세스들이 번갈아 실행되는 것
  - 프로세스의 응답시간을 최소화 시키는데 목적
 
-### 7. Multi Process
+### 8. Multi Process
 
-### 8. Multi Thread
+### 9. Multi Thread
